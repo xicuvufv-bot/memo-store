@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEMO STORE 🦅💙 | ميمو ستور | متجر فري فاير الرسمي</title>
+    <meta name="description" content="MEMO STORE 🦅💙 | المتجر الرسمي والرئيسي لفري فاير — بيع، شراء، بدل، أقساط، شحن. محتل لعبة فري فاير وصاحب أقوى الحسابات داخل سيرفر مينا بالكامل 🥇">
+    <meta property="og:title" content="MEMO STORE 🦅💙 | ميمو ستور">
+    <meta property="og:description" content="المتجر الرسمي والرئيسي للخدمات والشحن — بيع، شراء، بدل، أقساط، شحن فري فاير. استلام وتسليم لجميع الدول.">
+    <meta property="og:image" content="assets/images/profile-avatar.jpg">
+    <link rel="icon" type="image/jpeg" href="assets/images/profile-avatar.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== Background Effects ===== -->
+    <div class="bg-layer"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <canvas id="particles"></canvas>
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- ===== Preloader ===== -->
+    <div class="preloader" id="preloader">
+        <div class="loader-avatar"><img src="assets/images/profile-avatar.jpg" alt="Memo Store"></div>
+        <div class="loader-ring"></div>
+        <div class="loader-text">MEMO <span>STORE</span></div>
+    </div>
+
+    <!-- ===== Navbar ===== -->
+    <header class="navbar" id="navbar">
+        <nav class="nav-inner container">
+            <a href="#home" class="nav-logo">
+                <img src="assets/images/profile-avatar.jpg" alt="Memo Store Logo">
+                <div class="nav-logo-text">
+                    <strong>MEMO <span>STORE</span></strong>
+                    <small>متجر فري فاير الرسمي</small>
+                </div>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">الرئيسية</a></li>
+                <li><a href="#services">خدماتنا</a></li>
+                <li><a href="#why">ليه ميمو؟</a></li>
+                <li><a href="#accounts">الحسابات</a></li>
+                <li><a href="#channels">القنوات</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="https://wa.me/201091349700?text=مرحباً+ميمو+ستور+🦅+عايز+أستفسر+عن+خدمة" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm pulse-btn">
+                    <i class="fa-brands fa-whatsapp"></i> اطلب دلوقتي
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="القائمة">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="home">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="hero-badge reveal">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    المتجر الرسمي والرئيسي للخدمات والشحن
+                </span>
+                <h1 class="reveal">
+                    محتل لعبة <span class="grad-text">فري فاير</span><br>
+                    وصاحب <span class="grad-text">أقوى الحسابات</span> 🦅
+                </h1>
+                <p class="hero-sub reveal">
+                    متجر متخصص لكافة خدمات فري فاير — بيع، شراء، بدل، أقساط، شحن.
+                    داخل <strong>سيرفر مينا</strong> بالكامل 🥇🔥
+                </p>
+                <div class="hero-tags reveal">
+                    <span class="tag"><i class="fa-solid fa-bolt"></i> شحن فوري</span>
+                    <span class="tag"><i class="fa-solid fa-money-bill-transfer"></i> بيع وشراء</span>
+                    <span class="tag"><i class="fa-solid fa-arrows-rotate"></i> بدل حسابات</span>
+                    <span class="tag"><i class="fa-solid fa-calendar-check"></i> أقساط</span>
+                    <span class="tag"><i class="fa-solid fa-globe"></i> جميع الدول</span>
+                </div>
+                <div class="hero-cta reveal">
+                    <a href="https://wa.me/201091349700?text=مرحباً+ميمو+ستور+🦅+عايز+أطلب+دلوقتي" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg shine">
+                        <i class="fa-brands fa-whatsapp"></i> اطلب عبر واتساب
+                    </a>
+                    <a href="#accounts" class="btn btn-ghost btn-lg">
+                        <i class="fa-solid fa-trophy"></i> شوف أقوى الحسابات
+                    </a>
+                </div>
+                <div class="hero-stats reveal">
+                    <div class="stat">
+                        <span class="stat-num" data-count="168" data-suffix="K+">0</span>
+                        <span class="stat-label">متابع على تيك توك</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-num" data-count="27" data-suffix="K+">0</span>
+                        <span class="stat-label">متابع القناة الرئيسية</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-num" data-count="9" data-suffix="K+">0</span>
+                        <span class="stat-label">قناة المسابقات</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-num" data-count="24" data-suffix="/7">0</span>
+                        <span class="stat-label">دعم وخدمة</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual reveal">
+                <div class="hero-card">
+                    <div class="hero-card-ring"></div>
+                    <div class="hero-img-wrap">
+                        <img src="assets/images/profile-avatar.jpg" alt="Memo Store Profile" class="hero-img">
+                        <span class="hero-live"><i class="fa-solid fa-circle"></i> متجر نشط الآن</span>
+                    </div>
+                    <div class="hero-card-info">
+                        <h3>MEMO STORE <span>🦅💙</span></h3>
+                        <p>أقوى حسابات سيرفر مينا</p>
+                        <div class="hero-social">
+                            <a href="https://www.tiktok.com/@memo_store111" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                            <a href="https://www.instagram.com/memo__store11" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="https://whatsapp.com/channel/0029Vb7gexcJkK7IkrRhx63Y" target="_blank" rel="noopener" aria-label="WhatsApp Channel"><i class="fa-brands fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="float-card float-card-1">
+                    <i class="fa-solid fa-medal"></i>
+                    <div><strong>رقم 1</strong><span>سيرفر مينا</span></div>
+                </div>
+                <div class="float-card float-card-2">
+                    <i class="fa-solid fa-fire"></i>
+                    <div><strong>شحن فوري</strong><span>لجميع الدول</span></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-hint">
+            <span>اسحب للأسفل</span>
+            <i class="fa-solid fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- ===== Marquee ===== -->
+    <div class="marquee">
+        <div class="marquee-track">
+            <span>🦅 بيع حسابات</span><span>💎 شراء حسابات</span><span>🔄 بدل حسابات</span><span>📅 أقساط</span><span>⚡ شحن فوري</span><span>🌍 جميع الدول</span><span>🥇 سيرفر مينا</span><span>✅ تعاملات واتساب فقط</span>
+            <span>🦅 بيع حسابات</span><span>💎 شراء حسابات</span><span>🔄 بدل حسابات</span><span>📅 أقساط</span><span>⚡ شحن فوري</span><span>🌍 جميع الدول</span><span>🥇 سيرفر مينا</span><span>✅ تعاملات واتساب فقط</span>
+        </div>
+    </div>
+
+    <!-- ===== Services ===== -->
+    <section class="section" id="services">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-kicker">خدماتنا</span>
+                <h2>كل خدمات <span class="grad-text">فري فاير</span> في مكان واحد</h2>
+                <p>كل تعاملاتنا واتساب فقط ✅ — استلام وتسليم متاح لجميع الدول</p>
+            </div>
+            <div class="services-grid">
+                <article class="service-card reveal" style="--d:0">
+                    <div class="service-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+                    <h3>بيع حسابات</h3>
+                    <p>بيع حسابات قوية ومميزة بأسعار تنافسية — أقوى حسابات سيرفر مينا.</p>
+                    <a href="https://wa.me/201035171616?text=مرحباً+ميمو+ستور+🦅+عايز+أعرض+حساب+للبيع" target="_blank" rel="noopener" class="card-link">اطلب الحساب <i class="fa-solid fa-arrow-left"></i></a>
+                </article>
+                <article class="service-card reveal" style="--d:1">
+                    <div class="service-icon"><i class="fa-solid fa-bag-shopping"></i></div>
+                    <h3>شراء حسابات</h3>
+                    <p>بنشتري منك حساباتك بسعر عادل وتقييم فوري من فريق متخصص.</p>
+                    <a href="https://wa.me/201035171616?text=مرحباً+ميمو+ستور+🦅+عندي+حساب+عايز+أبيعه" target="_blank" rel="noopener" class="card-link">بيّع حسابك <i class="fa-solid fa-arrow-left"></i></a>
+                </article>
+                <article class="service-card reveal" style="--d:2">
+                    <div class="service-icon"><i class="fa-solid fa-arrows-rotate"></i></div>
+                    <h3>بدل حسابات</h3>
+                    <p>بدل حسابك بأي حساب يناسبك بسرعة وأمان — والفرق محسوب بعدل.</p>
+                    <a href="https://wa.me/201035171616?text=مرحباً+ميمو+ستور+🦅+عايز+أبدل+حساب" target="_blank" rel="noopener" class="card-link">ابدأ البدل <i class="fa-solid fa-arrow-left"></i></a>
+                </article>
+                <article class="service-card reveal" style="--d:3">
+                    <div class="service-icon"><i class="fa-solid fa-calendar-check"></i></div>
+                    <h3>أقساط</h3>
+                    <p>قسّط حسابك على دفعات مريحة — اقعد على حسابك وتواصل من غير عجلة.</p>
+                    <a href="https://wa.me/201035171616?text=مرحباً+ميمو+ستور+🦅+عايز+أقساط+حساب" target="_blank" rel="noopener" class="card-link">اطلب أقساط <i class="fa-solid fa-arrow-left"></i></a>
+                </article>
+                <article class="service-card hot reveal" style="--d:4">
+                    <span class="hot-badge"><i class="fa-solid fa-fire"></i> الأكثر طلباً</span>
+                    <div class="service-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <h3>شحن فري فاير</h3>
+                    <p>شحن سريع وآمن لجميع الدول — رقم الشحن المخصص للشحن فقط 💎.</p>
+                    <a href="https://wa.me/201035231313?text=مرحباً+ميمو+ستور+🦅+عايز+أشحن+فري+فاير" target="_blank" rel="noopener" class="card-link">اشحن الآن <i class="fa-solid fa-arrow-left"></i></a>
+                </article>
+                <article class="service-card reveal" style="--d:5">
+                    <div class="service-icon"><i class="fa-solid fa-headset"></i></div>
+                    <h3>دعم واستشارات</h3>
+                    <p>فريق دعم متواجد 24/7 لمساعدتك في أي استفسار — متاح لجميع الدول.</p>
+                    <a href="https://wa.me/201091349700?text=مرحباً+ميمو+ستور+🦅+عندي+استفسار" target="_blank" rel="noopener" class="card-link">كلمنا دلوقتي <i class="fa-solid fa-arrow-left"></i></a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Why Us ===== -->
+    <section class="section why-section" id="why">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-kicker">ليه ميمو ستور؟</span>
+                <h2>أقوى <span class="grad-text">أسباب</span> تختارنا</h2>
+                <p>احنا مش متجر عادي — احنا رقم 1 في سيرفر مينا</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-item reveal" style="--d:0">
+                    <div class="why-icon"><i class="fa-solid fa-medal"></i></div>
+                    <h4>رقم 1 في سيرفر مينا</h4>
+                    <p>محتل اللعبة وصاحب أقوى الحسابات داخل سيرفر مينا بالكامل 🥇</p>
+                </div>
+                <div class="why-item reveal" style="--d:1">
+                    <div class="why-icon"><i class="fa-solid fa-rocket"></i></div>
+                    <h4>شحن فوري وسريع</h4>
+                    <p>شحن يوصلك في أسرع وقت ممكن — فوري وآمن على رقم مخصص للشحن فقط.</p>
+                </div>
+                <div class="why-item reveal" style="--d:2">
+                    <div class="why-icon"><i class="fa-solid fa-handshake"></i></div>
+                    <h4>ثقة وأمان</h4>
+                    <p>آلاف المعاملات الناجحة وثقة مجتمعنا — كل تعاملاتنا واتساب فقط ✅.</p>
+                </div>
+                <div class="why-item reveal" style="--d:3">
+                    <div class="why-icon"><i class="fa-solid fa-globe"></i></div>
+                    <h4>جميع الدول</h4>
+                    <p>استلام وتسليم متاح لجميع الدول — أينما كنت احنا معاك.</p>
+                </div>
+                <div class="why-item reveal" style="--d:4">
+                    <div class="why-icon"><i class="fa-solid fa-tags"></i></div>
+                    <h4>أفضل الأسعار</h4>
+                    <p>أسعار تنافسية على كل الخدمات والشحن — عروض ومسابقات مستمرة.</p>
+                </div>
+                <div class="why-item reveal" style="--d:5">
+                    <div class="why-icon"><i class="fa-solid fa-headset"></i></div>
+                    <h4>دعم 24/7</h4>
+                    <p>فريق دعم كامل شغال على مدار الساعة لخدمتك في أي وقت.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Stats Banner ===== -->
+    <section class="stats-banner">
+        <div class="stats-bg" style="background-image:url('assets/images/background.jpg')"></div>
+        <div class="container stats-overlay">
+            <div class="stat reveal">
+                <span class="stat-num" data-count="168" data-suffix="K+">0</span>
+                <span class="stat-label">متابع تيك توك</span>
+            </div>
+            <div class="stat reveal">
+                <span class="stat-num" data-count="27" data-suffix="K+">0</span>
+                <span class="stat-label">متابع قناة واتساب</span>
+            </div>
+            <div class="stat reveal">
+                <span class="stat-num" data-count="9" data-suffix="K+">0</span>
+                <span class="stat-label">قناة المسابقات</span>
+            </div>
+            <div class="stat reveal">
+                <span class="stat-num" data-count="100" data-suffix="%">0</span>
+                <span class="stat-label">ضمان الثقة</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Accounts ===== -->
+    <section class="section" id="accounts">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-kicker">أقوى الحسابات</span>
+                <h2>حسابات <span class="grad-text">ملكية</span> بانتظارك 💎</h2>
+                <p>الأرقام المخصصة لعرض الحسابات — تواصل وشوف أقوى عروض سيرفر مينا</p>
+            </div>
+            <div class="accounts-wrap reveal">
+                <div class="accounts-visual">
+                    <img src="assets/images/background.jpg" alt="Memo Store Accounts" class="accounts-img">
+                    <div class="accounts-glow"></div>
+                    <span class="accounts-badge"><i class="fa-solid fa-crown"></i> أقوى الحسابات</span>
+                </div>
+                <div class="accounts-info">
+                    <h3>صاحب أقوى الحسابات داخل سيرفر مينا بالكامل 🥇🦅🔥</h3>
+                    <p>عندنا تشكيلة حسابات فري فاير قوية ومميزة — بيع، شراء، بدل، أقساط. اختار اللي يناسبك وكلمنا على أرقام عرض الحسابات:</p>
+                    <a href="https://wa.me/201035171616?text=مرحباً+ميمو+ستور+🦅+عايز+أشوف+الحسابات" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg shine">
+                        <i class="fa-brands fa-whatsapp"></i> رقم عرض الحسابات 1
+                    </a>
+                    <a href="https://wa.me/201095236175?text=مرحباً+ميمو+ستور+🦅+عايز+أشوف+الحسابات" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">
+                        <i class="fa-brands fa-whatsapp"></i> رقم عرض الحسابات 2
+                    </a>
+                    <p class="accounts-note"><i class="fa-solid fa-circle-info"></i> الأرقام الوحيدة المخصصة لعرض الحسابات — أي رقم تاني مش مننا خلي بالك ⚠️</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Channels ===== -->
+    <section class="section channels-section" id="channels">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-kicker">جرب تدخل صحبتك 😉</span>
+                <h2>قنوات <span class="grad-text">واتساب</span> ميمو ستور</h2>
+                <p>تابعنا وانضم للمجتمع — عروض، حسابات، ومسابقات يومية</p>
+            </div>
+            <div class="channels-grid">
+                <a href="https://whatsapp.com/channel/0029Vb7gexcJkK7IkrRhx63Y" target="_blank" rel="noopener" class="channel-card reveal" style="--d:0">
+                    <img src="assets/images/channel-logo.jpg" alt="MEMO STORE Channel">
+                    <div>
+                        <h3>MEMO STORE 🦅💙</h3>
+                        <p><i class="fa-solid fa-users"></i> 27K+ متابع — القناة الرئيسية</p>
+                        <span class="channel-btn"><i class="fa-brands fa-whatsapp"></i> تابع القناة</span>
+                    </div>
+                </a>
+                <a href="https://whatsapp.com/channel/0029VbBY5DM77qVJWIiGUC2e" target="_blank" rel="noopener" class="channel-card reveal" style="--d:1">
+                    <img src="assets/images/contests-logo.jpg" alt="MEMO STORE مسابقات">
+                    <div>
+                        <h3>MEMO STORE مسابقات 🏆</h3>
+                        <p><i class="fa-solid fa-users"></i> 9K+ متابع — مسابقات وجوائز</p>
+                        <span class="channel-btn"><i class="fa-brands fa-whatsapp"></i> شارك في المسابقات</span>
+                    </div>
+                </a>
+                <a href="https://chat.whatsapp.com/ChRUTymOWvo4dWEiQJj3Mw" target="_blank" rel="noopener" class="channel-card community reveal" style="--d:2">
+                    <div class="community-icon"><i class="fa-solid fa-people-group"></i></div>
+                    <div>
+                        <h3>مجتمع ميمو 🗣️</h3>
+                        <p><i class="fa-solid fa-comments"></i> جروب المجتمع — ناقش وتواصل معانا</p>
+                        <span class="channel-btn"><i class="fa-brands fa-whatsapp"></i> انضم للمجتمع</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Social ===== -->
+    <section class="section" id="social">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-kicker">تابعنا في كل مكان</span>
+                <h2>منصات <span class="grad-text">التواصل</span> الاجتماعي</h2>
+                <p>المتابعة على المنصات الرسمية فقط — خلي بالك من الحسابات المزيفة ⚠️</p>
+            </div>
+            <div class="social-grid">
+                <a href="https://www.tiktok.com/@memo_store111" target="_blank" rel="noopener" class="social-card tiktok reveal" style="--d:0">
+                    <div class="social-icon"><i class="fa-brands fa-tiktok"></i></div>
+                    <h4>تيك توك المتجر</h4>
+                    <p>@memo_store111 — 168K+ متابع</p>
+                    <span class="social-follow">تابعنا <i class="fa-solid fa-arrow-left"></i></span>
+                </a>
+                <a href="https://www.instagram.com/memo__store11" target="_blank" rel="noopener" class="social-card instagram reveal" style="--d:1">
+                    <div class="social-icon"><i class="fa-brands fa-instagram"></i></div>
+                    <h4>إنستغرام المتجر</h4>
+                    <p>@memo__store11</p>
+                    <span class="social-follow">تابعنا <i class="fa-solid fa-arrow-left"></i></span>
+                </a>
+                <a href="https://www.tiktok.com/@memo_gamer11" target="_blank" rel="noopener" class="social-card tiktok reveal" style="--d:2">
+                    <div class="social-icon"><i class="fa-brands fa-tiktok"></i></div>
+                    <h4>تيك توك صناعة المحتوى</h4>
+                    <p>@memo_gamer11</p>
+                    <span class="social-follow">تابعنا <i class="fa-solid fa-arrow-left"></i></span>
+                </a>
+                <a href="https://www.instagram.com/memo_gamer11" target="_blank" rel="noopener" class="social-card instagram reveal" style="--d:3">
+                    <div class="social-icon"><i class="fa-brands fa-instagram"></i></div>
+                    <h4>إنستغرام صناعة المحتوى</h4>
+                    <p>@memo_gamer11</p>
+                    <span class="social-follow">تابعنا <i class="fa-solid fa-arrow-left"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section faq-section" id="faq">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-kicker">الأسئلة الشائعة</span>
+                <h2>عندك <span class="grad-text">سؤال</span>؟ 👇</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item reveal">
+                    <button class="faq-q">
+                        <span>إزاي أطلب حساب أو شحن؟</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-a"><p>كل تعاملاتنا واتساب فقط ✅ — كلمنا على أرقامنا الرسمية اللي موجودة في الموقع وحدد الخدمة اللي عايزها وهنرد عليك في أسرع وقت.</p></div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-q">
+                        <span>البيع والشراء متاح في دول إيه؟</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-a"><p>استلام وتسليم متاح لجميع الدول 🌍 — كلمنا وحدد بلدك وهنقولك طريقة التعامل.</p></div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-q">
+                        <span>في حسابات بالأقساط؟</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-a"><p>أيوه، بنوفر أقساط على الحسابات — قسط حسابك على دفعات مريحة بدون عجلة. تواصل معانا لمعرفة التفاصيل.</p></div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-q">
+                        <span>إزاي أتأكد إن الأرقام دي رسمية؟</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-a"><p>الأرقام الرسمية الوحيدة هي اللي موجودة في الموقع والقناة الرسمية فقط — غير مسئولين عن أي متجر أو شخص غير الموجودين بالأعلى ⚠️</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-kicker">تواصل معنا</span>
+                <h2>أرقامنا <span class="grad-text">الرسمية</span> الوحيدة ✅</h2>
+                <p>كل تعاملاتنا واتساب فقط — كلمنا على أي رقم حسب الخدمة</p>
+            </div>
+            <div class="contact-grid">
+                <a href="https://wa.me/201091349700?text=مرحباً+ميمو+ستور+🦅" target="_blank" rel="noopener" class="contact-card main reveal" style="--d:0">
+                    <div class="contact-avatar"><img src="assets/images/profile-avatar.jpg" alt="Memo Store"></div>
+                    <div class="contact-info">
+                        <span class="contact-role">الرقم الرئيسي</span>
+                        <h4>ميمو ستور 🦅</h4>
+                        <p>+20 109 134 9700</p>
+                    </div>
+                    <i class="fa-brands fa-whatsapp contact-wa"></i>
+                </a>
+                <a href="https://wa.me/201035171616?text=مرحباً+ميمو+ستور+🦅" target="_blank" rel="noopener" class="contact-card reveal" style="--d:1">
+                    <div class="contact-avatar"><i class="fa-solid fa-user-tie"></i></div>
+                    <div class="contact-info">
+                        <span class="contact-role">عرض الحسابات 1</span>
+                        <h4>مساعد ميمو ستور</h4>
+                        <p>+20 103 517 1616</p>
+                    </div>
+                    <i class="fa-brands fa-whatsapp contact-wa"></i>
+                </a>
+                <a href="https://wa.me/201095236175?text=مرحباً+ميمو+ستور+🦅" target="_blank" rel="noopener" class="contact-card reveal" style="--d:2">
+                    <div class="contact-avatar"><i class="fa-solid fa-user-tie"></i></div>
+                    <div class="contact-info">
+                        <span class="contact-role">عرض الحسابات 2</span>
+                        <h4>المساعد التاني</h4>
+                        <p>+20 109 523 6175</p>
+                    </div>
+                    <i class="fa-brands fa-whatsapp contact-wa"></i>
+                </a>
+                <a href="https://wa.me/201035231313?text=مرحباً+ميمو+ستور+🦅+عايز+أشحن" target="_blank" rel="noopener" class="contact-card topup reveal" style="--d:3">
+                    <div class="contact-avatar"><i class="fa-solid fa-bolt"></i></div>
+                    <div class="contact-info">
+                        <span class="contact-role">للشحن فقط 💎</span>
+                        <h4>شحن فري فاير</h4>
+                        <p>+20 103 523 1313</p>
+                    </div>
+                    <i class="fa-brands fa-whatsapp contact-wa"></i>
+                </a>
+            </div>
+            <div class="contact-warning reveal">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                غير مسئولين عن أي متجر أو شخص غير الموجودين في هذا الموقع — اعتمد الأرقام الرسمية فقط ⚠️
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <img src="assets/images/profile-avatar.jpg" alt="MEMO STORE">
+                    <h3>MEMO <span>STORE</span> 🦅💙</h3>
+                    <p>المتجر الرسمي والرئيسي للخدمات والشحن — محتل فري فاير سيرفر مينا بالكامل 🥇</p>
+                </div>
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <a href="#home">الرئيسية</a>
+                    <a href="#services">خدماتنا</a>
+                    <a href="#accounts">الحسابات</a>
+                    <a href="#channels">القنوات</a>
+                    <a href="#contact">تواصل معنا</a>
+                </div>
+                <div class="footer-social">
+                    <h4>تابعنا</h4>
+                    <div class="footer-social-icons">
+                        <a href="https://whatsapp.com/channel/0029Vb7gexcJkK7IkrRhx63Y" target="_blank" rel="noopener" aria-label="WhatsApp Channel"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="https://www.tiktok.com/@memo_store111" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://www.instagram.com/memo__store11" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                    <a href="https://wa.me/201091349700" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">كلمنا واتساب</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 MEMO STORE 🦅💙 — جميع الحقوق محفوظة</p>
+                <p class="footer-note">تعاملات واتساب فقط ✅</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== Floating ===== -->
+    <a href="https://wa.me/201091349700?text=مرحباً+ميمو+ستور+🦅+عايز+أطلب" target="_blank" rel="noopener" class="floating-wa" aria-label="تواصل واتساب">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="floating-tip">اطلب دلوقتي!</span>
+    </a>
+    <button class="to-top" id="toTop" aria-label="العودة للأعلى"><i class="fa-solid fa-chevron-up"></i></button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
